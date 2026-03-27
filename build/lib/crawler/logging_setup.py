@@ -1,0 +1,36 @@
+"""Structured logging configuration using structlog."""
+
+from __future__ import annotations
+
+import logging
+
+import structlog
+
+
+def setup_logging(*, debug: bool = False) -> None:
+    """Configure structlog with console output.
+
+    Uses ConsoleRenderer for colourful, human‑readable output during
+    development and CLI usage.  Adds timestamps, log level, and
+    exception rendering.
+    """
+    level = logging.DEBUG if debug else logging.INFO
+
+    structlog.configure(
+        processors=[
+            structlog.contextvars.merge_contextvars,
+            structlog.processors.add_log_level,
+            structlog.processors.StackInfoRenderer(),
+            structlog.dev.set_exc_info,
+            structlog.processors.TimeStamper(fmt="%Y-%m-%d %H:%M:%S", utc=False),
+            structlog.dev.ConsoleRenderer(
+                colors=True,
+                pad_event=35,
+                sort_keys=False,
+            ),
+        ],
+        wrapper_class=structlog.make_filtering_bound_logger(level),
+        context_class=dict,
+        logger_factory=structlog.PrintLoggerFactory(),
+        cache_logger_on_first_use=False,
+    )

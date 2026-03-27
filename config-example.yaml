@@ -1,0 +1,15 @@
+# JawaPos Crawler Configuration
+seed_url: "https://www.localhost.com"
+max_depth: 3
+max_pages: 500
+max_links_per_page: 50
+concurrency: 10
+timeout_seconds: 15
+follow_redirects: true
+respect_robots_txt: false
+randomize_queue: true
+rate_limit_delay: 0.2
+output_format: "both"        # csv, json, or both
+output_directory: "./reports"
+database_path: "./crawl_data.db"
+user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"

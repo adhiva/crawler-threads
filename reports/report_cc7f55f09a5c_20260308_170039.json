@@ -1,0 +1,138 @@
+{
+  "run_id": "cc7f55f09a5c",
+  "generated_at": "20260308_170039",
+  "results": [
+    {
+      "run_id": "cc7f55f09a5c",
+      "source_page_url": "(seed)",
+      "raw_href": "https://www.jawapos.com",
+      "normalized_url": "https://www.jawapos.com",
+      "status_code": 200,
+      "final_url": null,
+      "response_time_ms": 820.56,
+      "depth": 0,
+      "checked_at": "2026-03-08T17:00:37.496472",
+      "error_message": null
+    },
+    {
+      "run_id": "cc7f55f09a5c",
+      "source_page_url": "https://www.jawapos.com",
+      "raw_href": "https://opini/2602130226/koperasi-ekonomi-indonesia-dan-relevansi-gen-z",
+      "normalized_url": "https://opini/2602130226/koperasi-ekonomi-indonesia-dan-relevansi-gen-z",
+      "status_code": null,
+      "final_url": null,
+      "response_time_ms": 0.0,
+      "depth": 1,
+      "checked_at": "2026-03-08T17:00:37.800126",
+      "error_message": "ConnectError: [Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "run_id": "cc7f55f09a5c",
+      "source_page_url": "https://www.jawapos.com",
+      "raw_href": "https://www.jawapos.com/sports/2603080271/sejarah-tercipta-ganda-campuran-non-unggulan-asal-taiwan-juarai-all-england-2026",
+      "normalized_url": "https://www.jawapos.com/sports/2603080271/sejarah-tercipta-ganda-campuran-non-unggulan-asal-taiwan-juarai-all-england-2026",
+      "status_code": 200,
+      "final_url": null,
+      "response_time_ms": 140.91,
+      "depth": 1,
+      "checked_at": "2026-03-08T17:00:37.893339",
+      "error_message": null
+    },
+    {
+      "run_id": "cc7f55f09a5c",
+      "source_page_url": "https://www.jawapos.com",
+      "raw_href": "https://www.jawapos.com/sepak-bola-indonesia/2603080265/persib-bandung-siap-hadapi-persik-kediri-di-gbla-thom-haye-target-kami-3-poin",
+      "normalized_url": "https://www.jawapos.com/sepak-bola-indonesia/2603080265/persib-bandung-siap-hadapi-persik-kediri-di-gbla-thom-haye-target-kami-3-poin",
+      "status_code": 200,
+      "final_url": null,
+      "response_time_ms": 140.77,
+      "depth": 1,
+      "checked_at": "2026-03-08T17:00:37.894417",
+      "error_message": null
+    },
+    {
+      "run_id": "cc7f55f09a5c",
+      "source_page_url": "https://www.jawapos.com",
+      "raw_href": "https://www.jawapos.com/surabaya-raya/2603080226/begal-bersenjata-viral-di-jalan-arjuno-surabaya-ditangkap-polisi-usai-sebulan-jadi-buronan",
+      "normalized_url": "https://www.jawapos.com/surabaya-raya/2603080226/begal-bersenjata-viral-di-jalan-arjuno-surabaya-ditangkap-polisi-usai-sebulan-jadi-buronan",
+      "status_code": 200,
+      "final_url": null,
+      "response_time_ms": 149.61,
+      "depth": 1,
+      "checked_at": "2026-03-08T17:00:37.903002",
+      "error_message": null
+    },
+    {
+      "run_id": "cc7f55f09a5c",
+      "source_page_url": "https://www.jawapos.com",
+      "raw_href": "https://www.jawapos.com/features",
+      "normalized_url": "https://www.jawapos.com/features",
+      "status_code": 200,
+      "final_url": null,
+      "response_time_ms": 278.09,
+      "depth": 1,
+      "checked_at": "2026-03-08T17:00:38.030335",
+      "error_message": null
+    },
+    {
+      "run_id": "cc7f55f09a5c",
+      "source_page_url": "https://www.jawapos.com",
+      "raw_href": "https://www.jawapos.com/opini/2602240188/ujian-parenting-di-bulan-ramadhan-membangun-disiplin-tanpa-kekerasan",
+      "normalized_url": "https://www.jawapos.com/opini/2602240188/ujian-parenting-di-bulan-ramadhan-membangun-disiplin-tanpa-kekerasan",
+      "status_code": 200,
+      "final_url": null,
+      "response_time_ms": 396.9,
+      "depth": 1,
+      "checked_at": "2026-03-08T17:00:38.150625",
+      "error_message": null
+    },
+    {
+      "run_id": "cc7f55f09a5c",
+      "source_page_url": "https://www.jawapos.com",
+      "raw_href": "https://www.jawapos.com/hobi-kesenangan",
+      "normalized_url": "https://www.jawapos.com/hobi-kesenangan",
+      "status_code": 200,
+      "final_url": null,
+      "response_time_ms": 446.63,
+      "depth": 1,
+      "checked_at": "2026-03-08T17:00:38.199471",
+      "error_message": null
+    },
+    {
+      "run_id": "cc7f55f09a5c",
+      "source_page_url": "https://www.jawapos.com",
+      "raw_href": "https://www.jawapos.com/sepak-bola-indonesia",
+      "normalized_url": "https://www.jawapos.com/sepak-bola-indonesia",
+      "status_code": 200,
+      "final_url": null,
+      "response_time_ms": 576.31,
+      "depth": 1,
+      "checked_at": "2026-03-08T17:00:38.329161",
+      "error_message": null
+    },
+    {
+      "run_id": "cc7f55f09a5c",
+      "source_page_url": "https://www.jawapos.com",
+      "raw_href": "https://www.jawapos.com/image/detail/8945/gereja-bongsari-salurkan-sembako-murah-menjelang-idul-fitri",
+      "normalized_url": "https://www.jawapos.com/image/detail/8945/gereja-bongsari-salurkan-sembako-murah-menjelang-idul-fitri",
+      "status_code": 200,
+      "final_url": null,
+      "response_time_ms": 577.54,
+      "depth": 1,
+      "checked_at": "2026-03-08T17:00:38.330824",
+      "error_message": null
+    },
+    {
+      "run_id": "cc7f55f09a5c",
+      "source_page_url": "https://www.jawapos.com",
+      "raw_href": "https://www.jawapos.com/tag/surabaya",
+      "normalized_url": "https://www.jawapos.com/tag/surabaya",
+      "status_code": 200,
+      "final_url": null,
+      "response_time_ms": 621.74,
+      "depth": 1,
+      "checked_at": "2026-03-08T17:00:38.375648",
+      "error_message": null
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[project]
+name = "jawapos-crawler"
+version = "1.0.0"
+description = "JawaPos Internal Link Scraper & Link Status Reporter"
+requires-python = ">=3.9"
+dependencies = [
+    "httpx>=0.27",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+    "pydantic>=2.0",
+    "pyyaml>=6.0",
+    "structlog>=24.0",
+]
+
+[project.scripts]
+jawapos-crawl = "crawler.cli:main"
+jawapos-open = "crawler.opener:main"
+[tool.setuptools.packages.find]
+include = ["crawler*"]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
